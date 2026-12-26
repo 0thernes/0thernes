@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 154" width="1000" height="154" role="img" aria-labelledby="t d">
+<title id="t">Five studies in computation</title>
+<desc id="d">A Life glider, a 40-pin 6502, the Mermin–Peres square, a four-gate circuit restoring its middle bit, and three stages of a ternary progression-free construction.</desc>
+<defs>
+  <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".9" fill="#88b6cc" opacity=".22"/></pattern>
+  <pattern id="cells" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="13" height="13" rx="2" fill="#214442"/></pattern>
+  <g id="cell"><rect width="13" height="13" rx="2" fill="#7cf7b6"/></g>
+  <g id="pin"><path d="M0 0V10M0 64V74" stroke="#ffd694" stroke-width="4.5"/></g>
+  <g id="four"><use xlink:href="#pin"/><use xlink:href="#pin" x="8"/><use xlink:href="#pin" x="16"/><use xlink:href="#pin" x="24"/></g>
+  <g id="gate" stroke="#72dfed" stroke-width="2.5"><path d="M0 0V30"/><circle r="4" fill="#72dfed"/><circle cy="30" r="9" fill="#122139"/><path d="M-9 30H9M0 21V39"/></g>
+  <g id="pair"><rect width="5" height="13" rx="2"/><rect x="12" width="5" height="13" rx="2"/></g>
+  <g id="quartet"><use xlink:href="#pair"/><use xlink:href="#pair" x="36"/></g>
+</defs>
+<rect width="1000" height="154" rx="12" fill="#0d182a"/>
+<rect width="1000" height="154" rx="12" fill="url(#grid)"/>
+<path d="M200 32V122M400 32V122M600 32V122M800 32V122" stroke="#33465d"/>
+<g transform="translate(46 22)">
+  <rect width="112" height="112" fill="url(#cells)"/>
+  <use xlink:href="#cell" x="48" y="32"/><use xlink:href="#cell" x="64" y="48"/>
+  <use xlink:href="#cell" x="32" y="64"/><use xlink:href="#cell" x="48" y="64"/><use xlink:href="#cell" x="64" y="64"/>
+</g>
+<g transform="translate(224 40)">
+  <use xlink:href="#four"/><use xlink:href="#four" x="32"/><use xlink:href="#four" x="64"/><use xlink:href="#four" x="96"/><use xlink:href="#four" x="128"/>
+  <rect x="-5" y="10" width="162" height="54" rx="5" fill="#513f32" stroke="#edbc77" stroke-width="2"/>
+  <path d="M-5 29a8 8 0 1 1 0 16" fill="#0d182a" stroke="#edbc77" stroke-width="2"/>
+  <circle cx="7" cy="53" r="3" fill="#ffd694"/>
+  <text x="77" y="46" font-size="27" letter-spacing="5" text-anchor="middle" font-family="monospace" font-weight="bold" fill="#ffe0a2">6502</text>
+</g>
+<g transform="translate(500 77)" text-anchor="middle" font-family="monospace" font-size="17" font-weight="bold" fill="#ded3ff">
+  <path d="M-67 -48H67M-67 -16H67M-67 16H67M-67 48H67M-66 -48V48M-22 -48V48M22 -48V48M66 -48V48" fill="none" stroke="#7661a5" stroke-width="1.6"/>
+  <rect x="22" y="-48" width="44" height="96" fill="#442d61" stroke="#cca2ff" stroke-width="2"/>
+  <text x="-44" y="-26">XI</text><text y="-26">IX</text><text x="44" y="-26">XX</text>
+  <text x="-44" y="6">IY</text><text y="6">YI</text><text x="44" y="6">YY</text>
+  <text x="-44" y="38">XY</text><text y="38">YX</text><text x="44" y="38">ZZ</text>
+</g>
+<g transform="translate(640 47)">
+  <path d="M0 0H132M0 30H132M0 60H132" stroke="#5295b6" stroke-width="2"/>
+  <g font-size="17" font-family="monospace" fill="#a0f0fa"><text x="-17" y="5">x</text><text x="-17" y="35">b</text><text x="-17" y="65">y</text></g>
+  <use xlink:href="#gate" x="18" y="30"/><use xlink:href="#gate" x="50"/><use xlink:href="#gate" x="82" y="30"/><use xlink:href="#gate" x="114"/>
+</g>
+<g transform="translate(821 37)" fill="#ff9d86">
+  <rect width="161" height="13" rx="3" opacity=".42"/>
+  <path d="M0 25h53v13H0zM108 25h53v13h-53z" opacity=".62"/>
+  <path d="M0 50h17v13H0zM36 50h17v13H36zM108 50h17v13h-17zM144 50h17v13h-17z" opacity=".82"/>
+  <use xlink:href="#quartet" y="75"/><use xlink:href="#quartet" x="108" y="75"/>
+</g>
+</svg>
