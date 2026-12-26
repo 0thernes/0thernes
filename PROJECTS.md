@@ -62,7 +62,7 @@ For related optimization problems, the [comparison page](https://0thernes.github
 
 ## More ways in
 
-- **Analysis.** The Dales–Żelazko studies cover [the exterior tower](https://github.com/0thernes/dales-zelazko-exterior-tower), [finite spectral tests](https://github.com/0thernes/dales-zelazko-spectral-lab) and [persistent products](https://github.com/0thernes/Dales-Zelazko-Persistent-Products).
+- **Analysis.** The Dales–Żelazko studies center on [the teardown and kernel replay](https://github.com/0thernes/dales-zelazko-teardown) and [persistent products](https://github.com/0thernes/Dales-Zelazko-Persistent-Products) (earlier archived snapshots: [exterior tower](https://github.com/0thernes/dales-zelazko-exterior-tower), [spectral lab](https://github.com/0thernes/dales-zelazko-spectral-lab)).
 - **Physics.** Try [black-hole ray tracing](https://github.com/0thernes/black-hole-simulation-lab) or [a discrete model of holography](https://github.com/0thernes/ultrametrica).
 - **Models and creative code.** Inspect [a small language model](https://github.com/0thernes/neuralese), [tiny diffusion models](https://github.com/0thernes/neuralese-diffusion) or [procedurally generated worlds](https://github.com/0thernes/thingmaker).
 

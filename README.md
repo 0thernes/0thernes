@@ -5,13 +5,16 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--8168--9648-A6CE39.svg)](https://orcid.org/0009-0006-8168-9648)
 [![Master Archive](https://img.shields.io/badge/Archive-201%20Entries%20%7C%20453%20Results-005596.svg)](https://github.com/0thernes/0thernes-research-archive)
+[![Project Guide](https://img.shields.io/badge/Start%20Here-PROJECTS.md-14b8a6.svg)](https://github.com/0thernes/0thernes/blob/main/PROJECTS.md)
 [![Artificial Life](https://img.shields.io/badge/Pillar%20I-Artificial%20Life-10b981.svg)](#1-artificial-life--digital-biologics)
 [![Quantum Contextuality](https://img.shields.io/badge/Pillar%20II-Quantum%20Contextuality-6366f1.svg)](#2-quantum-contextuality-magic--algebraic-foundations)
 [![Catalytic Computing](https://img.shields.io/badge/Pillar%20III-Catalytic%20Computing-f59e0b.svg)](#3-catalytic-computing--complexity-theory)
 [![Hardware & History](https://img.shields.io/badge/Pillar%20IV-Hardware%20%26%20Computing%20History-0ea5e9.svg)](#4-computer-hardware-technology-bare-metal-systems--computing-history)
 [![Erdős #142](https://img.shields.io/badge/Pillar%20V-Erd%C5%91s%20%23142%20(OPEN)-7057ff.svg)](#5-erd%C5%91s-problem-142--additive-combinatorics)
 
-Independent research and engineering across **five core pillars**: **Artificial Life & digital biologics**, **quantum contextuality & finite symplectic geometry**, **catalytic computing & complexity barriers**, **computer hardware technology, bare-metal systems & computing history**, and **additive combinatorics / Erdős Problem #142** — anchored by zero-Mathlib **Lean 4** multi-kernel verification, exact integer/rational oracles, and reproducible open-science observatories.
+[![Five studies in computation — Artificial Life glider, MOS 6502 hardware, Mermin–Peres Pauli contextuality square, four-gate catalytic restoration circuit, and ternary progression-free set](./five-studies.svg)](https://github.com/0thernes/0thernes/blob/main/PROJECTS.md)
+
+Independent research and engineering across **five core pillars**: **Artificial Life & digital biologics**, **quantum contextuality & finite symplectic geometry**, **catalytic computing & complexity barriers**, **computer hardware technology, bare-metal systems & computing history**, and **additive combinatorics / Erdős Problem #142** — anchored by zero-Mathlib **Lean 4** multi-kernel verification, exact integer/rational oracles, and reproducible open-science observatories. *(New here? Start with the illustrated **[Project Guide (`PROJECTS.md`)](https://github.com/0thernes/0thernes/blob/main/PROJECTS.md)**.)*
 
 > **Honest Scope Notice:** Every preprint and software repository below is **not externally peer reviewed**, resolves `0 / 2,000` grand open problems in the Unsolved Problems Mega-Atlas (**Erdős Problem #142 remains OPEN**), and transparently discloses AI assistance under human direction. Machine-checked Lean 4 theorems (zero `sorry`, zero `admit`, zero `native_decide`, zero custom axioms), discrete software-model invariants, exact arithmetic/SAT certificates, and open conjectures are strictly separated in every package.
 
